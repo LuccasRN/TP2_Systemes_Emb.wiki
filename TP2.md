@@ -10,4 +10,4 @@ adrese ip Raspberry Pi: 172.18.32.44
 
 Node red authentification:
 login : wagnagay
-psw : wagnagay (pas d'espaces , pas de miniscule)
+psw : wagnagay (pas d'espaces , pas de majuscule)
